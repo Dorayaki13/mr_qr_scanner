@@ -1,0 +1,1 @@
+# mr_qr_scanner
